@@ -1,0 +1,6 @@
+{
+  "name": "Kora - 你在中国的本地朋友",
+  "description": "Kora - 你在中国的本地朋友（Your Local Friend in China）高品质中文生存与探索AI助手",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
